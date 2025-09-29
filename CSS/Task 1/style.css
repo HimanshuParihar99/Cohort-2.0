@@ -1,0 +1,67 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #f3f6f6;
+  line-height: 1.6;
+}
+
+.navbar {
+  text-align: center;
+  padding: 40px;
+  background: #1a2434;
+  color: white;
+}
+.footer {
+    bottom: 0;
+  text-align: center;
+  padding: 40px;
+  background: #1a2434;
+  color: white;
+}
+
+h4 {
+  font-weight: 300;
+  font-style: italic;
+  margin-top: 10px;
+}
+
+.container {
+  margin: auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.container div {
+  border-radius: 10px;
+  margin: 20px 0;
+  padding: 30px;
+  max-width: 1200px;
+  width: 100%; /* so it’s responsive */
+}
+
+
+ul {
+  padding: 0;
+}
+
+li {
+  border-radius: 5px;
+  margin: 10px 0;
+  list-style: none;
+  padding: 12px;
+  background-color: #f7f7f8;
+}
+
+.education { background-color: #f54553; }
+.skills { background-color: #35b4a5; }
+.projects { background-color: #548fb3; }
+.contact { background-color: #fbae70; }
+.about { background-color: #ffffff; }
