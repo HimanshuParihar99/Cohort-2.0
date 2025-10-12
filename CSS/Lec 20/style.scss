@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'helvetica neue';
+}
+
+body,
+html {
+    height: 100%;
+    width: 100%;
+}
+
+main {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    gap: 20px;
+
+    section {
+        height: 100%;
+        flex-grow: 1;
+        background-size: cover;
+        background-position: center;
+        transition: all 0.4s ease-in-out;
+        cursor: pointer;
+    }
+    section:hover {
+        flex-grow: 1.5;
+    }
+
+    section:nth-child(1) {
+        background-image: url(060288d0-6f01-4f62-a8ef-1ae173fbc2f5.jpeg);
+    }
+
+    section:nth-child(2) {
+        background-image: url(54ef0e16-dd85-4611-9009-9b90ef86b8cb.jpeg);
+    }
+
+    section:nth-child(3) {
+        background-image: url(69a60966-9bb5-4d60-beed-02721985d3b2.jpeg);
+    }
+
+    section:nth-child(4) {
+        background-image: url(985f9694-e314-4ad0-aeaa-7d6b9eee1bf4.jpeg);
+    }
+
+    section:nth-child(5) {
+        background-image: url(Demon\ Slayer_\ Kimetsu\ no\ Yaiba.jpeg);
+    }
+}
